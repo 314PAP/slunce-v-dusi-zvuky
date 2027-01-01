@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Slunce v duši">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7" />
+      <stop offset="50%" stop-color="#fed7aa" />
+      <stop offset="100%" stop-color="#99f6e4" />
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#fffbeb" stop-opacity="1" />
+      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="sunDisc" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#sky)" />
+  <circle cx="256" cy="248" r="185" fill="url(#sunGlow)" />
+  <circle cx="256" cy="248" r="112" fill="url(#sunDisc)" />
+  <path d="M96 348 Q176 318 256 344 T416 340" fill="none" stroke="#0f766e" stroke-width="14" stroke-linecap="round" opacity="0.55" />
+  <path d="M128 388 Q192 366 256 386 T384 382" fill="none" stroke="#0f766e" stroke-width="10" stroke-linecap="round" opacity="0.38" />
+</svg>

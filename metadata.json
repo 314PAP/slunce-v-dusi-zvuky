@@ -1,0 +1,6 @@
+{
+  "name": "Slunce v duši zvuky",
+  "description": "Klidná bilingvní meditační zvuková aplikace s řízeným dýcháním, přírodními zvuky a časovačem. / Calm bilingual meditation soundscape app with guided breathing, nature sounds, and timer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
